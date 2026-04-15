@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight text-azure font-black;
+  }
+  body {
+    @apply font-body bg-white text-brand-dark/70 leading-relaxed;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/60 backdrop-blur-3xl border border-azure/5 rounded-premium shadow-azure;
+  }
+  .blue-btn {
+    @apply bg-grad-sky text-white px-10 py-4 rounded-premium font-bold inline-block shadow-sky transition-all duration-500 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-xl active:scale-95 uppercase tracking-widest text-xs;
+  }
+  .glow-text {
+    text-shadow: 0 10px 30px rgba(17, 102, 247, 0.2);
+  }
+}
+
+/* Custom Animations */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+@keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.animate-float { animation: float 6s ease-in-out infinite; }
+.animate-spin-slow { animation: spin-slow 30s linear infinite; }
+
+/* Grid Pattern (Subtle Azure) */
+.section-grid {
+    background-image: linear-gradient(rgba(11, 22, 97, 0.02) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(11, 22, 97, 0.02) 1px, transparent 1px);
+    background-size: 60px 60px;
+}
+
+/* AI Beacon & State Utilities */
+.bot-msg {
+    @apply max-w-[85%] p-5 bg-azure/5 text-brand-dark/80 rounded-2xl rounded-bl-sm self-start leading-relaxed border border-azure/10 animate-fade-in;
+}
+
+.user-msg {
+    @apply max-w-[85%] p-5 bg-azure text-white rounded-2xl rounded-br-sm self-end leading-relaxed font-semibold animate-fade-in;
+}
+
+.animate-fade-in {
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

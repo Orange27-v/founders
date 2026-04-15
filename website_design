@@ -1,0 +1,203 @@
+Imagine and design a clean, premium website UI for **International Founders Conference 2026**, a **faith-driven global gathering** that blends spirituality, leadership, and entrepreneurship. Built on **Design System v2.0**, the experience should feel modern, powerful, and deeply meaningful—not just tech-focused, but purpose-driven.
+
+This is not a typical conference. It’s a **spiritual + leadership movement**. The UI should reflect:
+
+* authority, clarity, and inspiration
+* a sense of divine purpose and transformation
+* trust, credibility, and global relevance
+
+Keep the interface **simple, clean, and easy to understand**. No clutter. Clear navigation. Strong hierarchy. Every user—young or old—should instantly know where to click.
+
+### Visual Direction
+
+* Warm, rich tones (deep browns, gold accents, soft light glows)
+* Clean typography with bold, impactful headlines
+* Subtle spiritual cues (light rays, gradients, depth—not overdone)
+* Balanced mix of **modern tech + sacred atmosphere**
+
+### Core Pages & Experience
+
+* **Landing Page**:
+  Strong hero (theme: *Territorial Enlargement*), event dates, powerful CTA, spiritual tone
+* **Speakers**:
+  Respected ministers, leaders, founders — clean profiles with authority
+* **Schedule**:
+  Clearly structured sessions (morning/evening, special services like impartation, fire services)
+* **Tickets / Registration**:
+  Simple, fast, no friction
+* **Location & Access**:
+  Physical + virtual attendance clearly explained
+* **Media / Highlights**:
+  Past messages, clips, testimonies
+
+### Add Spiritual Context
+
+* Sections for **theme scripture**, declarations, or key messages
+* Highlight special sessions (e.g. impartation, dedication, thanksgiving)
+* Emphasize transformation, impact, and purpose—not just attendance
+
+### AI Assistant Page (Important)
+
+Add a **faith-aware AI assistant**:
+
+* Chat-style UI
+* Users can ask:
+
+  * “What session should I attend?”
+  *   “Explain the theme”
+  *   “Give me key speakers to follow”
+* Can guide users spiritually + practically (schedule, directions, purpose)
+* Clean, distraction-free interface
+
+### Interaction & Feel
+
+* Smooth transitions, subtle animations
+* Feels alive but calm—not noisy
+* Mobile-first (people will use it during the event live)
+
+### Overall Goal
+
+The UI should feel like a **global, spirit-led conference platform**—modern, clean, and intelligent, but rooted in faith, clarity, and purpose. Not just beautiful, but meaningful and easy to use.
+
+---
+
+# 🌌 The Imagination: "The Navigator's Horizon"
+
+The design for IFC 2026, themed **"Territorial Enlargement,"** is conceived as a digital sanctuary that bridges the gap between ancient wisdom and future leadership. It is not just a website; it is an invitation to expansion.
+
+## 1. The Hero Experience (The First Encounter)
+Imagine landing on a page where the background is a deep, rich **Vineyard Maroon (#61121d)**. A subtle, animated **golden compass** (Anointed Gold - #dfb15b) sits at the center, its needle gently swaying towards "True North." 
+*   **Typography**: The words "TERRITORIAL ENLARGEMENT" appear in a massive, bold **Montserrat** font, with a soft, ethereal light glow emanating from behind the letters to symbolize divine presence.
+*   **Atmosphere**: A faint, geometric grid pattern (latitudes and longitudes) scrolls slowly in the background, giving the sense of a strategic map being laid out for a kingdom conquest.
+
+## 2. The AI Assistant: "The Beacon"
+A clean, floating button in the bottom right corner, glowing with a soft gold pulse. When clicked, it expands into a minimalist chat interface.
+*   **Interaction**: It doesn't just answer questions; it provides context. If a user asks a spiritual question, it can reference the theme scripture (1 Chronicles 4:10). If they ask for a session, it shows a sleek, interactive card with the speaker's profile.
+
+## 3. High-Prestige Speaker Grid
+Instead of static boxes, speakers are displayed in elegant, high-contrast monochrome portraits that transition to warm gold-tinged color on hover. Their names and titles are set in **JetBrains Mono** font, reinforcing the "strategic/navigator" aesthetic.
+
+## 4. The Schedule "Timeline of Transformation"
+A vertical timeline that uses light rays to connect sessions. Evening "Fire Services" have a subtle glowing ember effect in the background, while morning "Syndicate Sessions" feel bright and professional.
+
+## 5. Practical Kingdom Logistics (Hotels & Access)
+Integrating the dynamic hotel booking system into the premium UI.
+*   **Hotel Gallery**: A horizontal scrolling section with "Heritage Cream" cards featuring high-res imagery of partner hotels with subtle gold borders.
+*   **QR Flow (The Entry Pass)**: After successful registration, the user is presented with a high-prestige **Digital Pass**. This pass features the QR code uniquely framed within a gold-foil SVG border, downloadable as a PDF or saved to a wallet.
+*   **Success Feedback**: When scanned, the interface displays a full-screen, glowing "SUCCESS" message with the participant's name and a "Verified for [Date]" timestamp.
+
+## 6. The Gatekeeper's Portal (Admin Dashboard & Analytics)
+A high-prestige analytical hub for the organizers to monitor the "Territorial Enlargement" in real-time.
+*   **Registration Pulse**: Real-time counters for Total Registry, International vs. Local distribution, and Revenue/Donation metrics.
+*   **Manual Verification**: A clean, distraction-free search interface for staff to verify participants by Name, Email, or Phone if QR is unavailable.
+*   **Live Attendance Tracking**: A dynamic stream of check-ins as they happen at the Dreamland Master’s City gates.
+
+## 7. UX Philosophy: The Sacred Interface
+The design operates on the principle of **"Quiet Authority."** 
+*   **Decluttered Focus**: Every element on the screen has space to breathe. No aggressive pop-ups or loud sales tactics. The focus is on the Message and the Mission.
+*   **Purposeful Motion**: Animations are not just for show; they signify growth and direction. The compass needle isn't random—it guides the eye to the key Call-to-Action.
+
+## 8. Micro-interactions & Depth
+*   **Parallax Maps**: As the user scrolls, the background grid and map textures move at different speeds, creating a sense of "Territory" with physical depth.
+*   **Glow States**: Buttons don't just change color; they emit a soft golden aura when hovered, symbolizing "Anointing."
+*   **Smooth Typography Reveals**: Headlines fade in and slide up slightly as they enter the viewport, giving them a monumental, "arising" feel.
+
+## 9. Mobile-First Adaptation
+Designed for the attendee on the move at Master's City.
+*   **The Bottom-Sheet Beacon**: On mobile, the AI assistant expands from the bottom as a "bottom sheet" for easy thumb access.
+*   **Quick-Access QR**: The participant's Entry Pass is always one tap away in a persistent but unobtrusive header icon.
+*   **Hierarchy**: Massive typography scales gracefully for readability in bright sunlight.
+
+## 10. Visionary Pillars: The Four Dimensions
+The "Territorial Enlargement" message is anchored by four strategic pillars, each with its own visual micro-environment:
+1.  **Global Expansion**: Visualized with a rotating 3D wireframe globe.
+2.  **Capacity Expansion**: Focus on shattering the "100-1000" barrier, represented by ascending geometric shapes.
+3.  **Empowered Leadership**: Rooted in kingdom wealth and resource management, using deeper gold accents.
+4.  **Turnaround Pastors**: A section dedicated to "Holy Ghost-led comebacks," featuring warm, hopeful light rays.
+
+## 11. The Resource Compendium (Store UI)
+Showcasing the transformative materials available for founders.
+*   **Interactive Compendium**: A high-prestige product gallery where books and digital resources are displayed as "Relics of Wisdom" on Heritage Cream pedestals.
+*   **CTA**: Clear, gold-buttoned "Acquire Resources" links.
+
+## 12. Cinematic Engagement
+*   **The Trailblazer's Message**: A premium video section featuring a custom-skinned player with gold controls, showcasing the conference trailer.
+
+## 13. The Timeline of Transformation (Schedule)
+Mapping the divine itinerary with clarity and power.
+*   **Monday 13th**: *The Opening Watch* (4:00 PM) - A grand, atmospheric introduction to the theme.
+*   **Tuesday 14th**: *The Syndicate Shift* (8:00 AM & 4:00 PM) - Strategy and leadership deep-dives.
+*   **Wednesday 15th**: *Fresh Fire Service* (8:00 AM & 4:00 PM) - Spiritual empowerment for expansion.
+*   **Thursday 16th**: *Impartation Service* (8:00 AM & 4:00 PM) - The final "seal" on the territory enlargement.
+
+## 14. The Dreamland Legacy (Special Feature)
+IFC 2026 concludes with the monumental **Dedication of Dreamland Master’s City**.
+*   **Visual Storytelling**: A dedicated section for the Fri 17th Dedication and Sun 19th Thanksgiving.
+*   **Atmosphere**: Use of architectural renders or high-res photos of the new city with "Heritage Cream" overlays and gold "Milestone" markers.
+
+## 15. The Authority Grid (Speakers)
+Showcasing the 12 vessels of influence.
+*   **Host Command**: **Pst. Korede & Esther Komaiya** positioned at the lead, symbolizing the home-base of the vision.
+*   **Global Generals**: Profiles for **Bishop David Oyedepo**, **Pst. Matthew Ashimolowo**, **Dr. Mike Murdock**, **Dr. Mensa Otabil**, **Pst. David Ibiyeomie**, **Dr. Paul Enenche**, **Rev. Biodun Fatoyinbo**, **Pst. Poju Oyemade**, **Rev. Tony Akinyemi**, and **Dr. Stanley Uzochukwu**.
+*   **Interaction**: Each speaker profile contains a link to "The Beacon" AI for their recent messages or session topics.
+
+---
+
+# 📂 Proposed Folder & File Structure (PHP Native)
+
+This structure follows **Design System v2.0** principles, ensuring modularity, speed, and seamless integration with the existing backend.
+
+```text
+/project_ifc
+├── /new_website               # The 2026 PHP Core
+│   ├── index.php              # Landing Page (The Navigator's Horizon)
+│   ├── speakers.php           # Global Leaders & Founders Gallery
+│   ├── schedule.php           # Timeline of Transformation
+│   ├── registration.php       # Seamless Attendance Portal
+│   ├── registered.php         # Post-Registration "Digital Pass" & QR
+│   ├── verify.php             # Scan/Manual Verification Interface (Staff Only)
+│   ├── ai-assistant.php       # "The Beacon" Dedicated Interface
+│   ├── dbconfig.php           # Central DB Connection & Helpers
+│   │
+│   ├── /admin                 # The Gatekeeper's Portal (Private)
+│   │   ├── dashboard.php      # Analytics & Registration Pulse
+│   │   ├── check-in.php       # Real-time scan logic
+│   │   └── analytics-map.php  # Global reach visualization
+│   │
+│   ├── /assets
+│   │   ├── /css
+│   │   │   ├── design-system.css  # CSS Tokens (Colors, Typography, Radii)
+│   │   │   ├── layout.css         # Grid & Layout logic
+│   │   │   ├── main.css           # Global styles
+│   │   │   ├── admin.css          # Admin-specific dashboard styles
+│   │   │   └── animations.css     # Transitions, glows, and compass logic
+│   │   │
+│   │   ├── /js
+│   │   │   ├── main.js            # Core UI Logic & Navigation
+│   │   │   ├── ai-beacon.js       # Faith-aware AI logic & Chat UI
+│   │   │   ├── verification.js    # QR Scanning & Manual Search logic
+│   │   │   ├── analytics.js       # Live charts and data visualization
+│   │   │   ├── countdown.js       # July 13th 2026 Target Logic
+│   │   │   └── smooth-scroll.js   # Interaction enhancements
+│   │   │
+│   │   ├── /img
+│   │   │   ├── /branding          # IFC 2026 Logos & Favicons
+│   │   │   ├── /speakers          # High-res authority portraits
+│   │   │   ├── /bg                # Grids, map textures, light rays
+│   │   │   └── /icons             # Custom compass, map-pin, fire icons
+│   │   │
+│   │   └── /fonts                 # Montserrat, Outfit, JetBrains Mono
+│   │
+│   └── /includes              # Reusable PHP components
+│       ├── header.php
+│       ├── footer.php
+│       ├── speaker-card.php
+│       ├── session-timeline.php
+│       ├── hotel-card.php
+│       └── admin-sidebar.php
+│
+├── information.md             # Technical Documentation
+├── planning.md                # Migration & Event Milestones
+└── theme.md                   # Brand Guidelines (Design System v2.0)
+```
+

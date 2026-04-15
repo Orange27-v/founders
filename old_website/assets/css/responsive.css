@@ -1,0 +1,868 @@
+@media screen and (max-width: 300px) {
+  .navbar {
+    padding: 0.9rem 0.9rem;
+    border-radius: 0;
+    top: 0;
+    background: #01062a;
+  }
+
+  .navbar-nav {
+    margin-top: 20px;
+  }
+
+  .navbar-light .navbar-nav .nav-link {
+    padding: 10px 20px;
+    background: #01062a;
+  }
+
+  .logo {
+    left: 10px;
+  }
+
+  .header__tagline {
+    font-size: 10px;
+  }
+
+  .hero {
+    height: 943px;
+    clip-path: polygon(0 0, 150% 0, 255% 89%, 0% 97%);
+    bottom: 0;
+    overflow-x: hidden;
+    z-index: -9999;
+  }
+
+  .hero-content {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .card-container {
+    position: absolute;
+    width: 285px;
+    height: 364px;
+    top: 44px;
+    left: 32px;
+  }
+
+  .card-container::before {
+    top: 45%;
+    left: 0;
+  }
+
+  .info-card_content {
+    padding: 30px 0;
+    margin: 0px;
+    position: relative;
+  }
+
+  .speaker-wrapper {
+    /* width: 350px; */
+    height: 200px;
+  }
+  .speaker-container {
+    height: 127px;
+  }
+
+  .speaker-container img {
+    top: -19px;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .middle-section-banner::before {
+    font-size: 2.5rem;
+    top: -21px;
+    left: 10%;
+    z-index: 999;
+    transform: translate(-7%, -50%);
+    background-size: 84px 50px;
+  }
+
+  .middle-section-banner::after {
+    font-size: 2.5rem;
+    bottom: -13px;
+    left: 0;
+    z-index: 999;
+    transform: translate(194%, 76%) rotate(0deg);
+  }
+
+  .information-section {
+    padding: 0;
+    clip-path: polygon(0 0, 100% 0, 358% 93%, 0% 100%);
+  }
+
+  .about-section {
+    text-align: center;
+    padding: 0 0 40px 0;
+  }
+
+  .about-section h3 {
+    padding: 40px 0 0 0;
+    font-size: 24px;
+    position: relative;
+    bottom: 20px;
+  }
+
+  .about-list-heading h5 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .check-list li {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .about-us-section::before {
+    display: none;
+  }
+
+  .hotel-section {
+    background-image: linear-gradient(135deg, #0b1661d6, #0a1562),
+      url(../images/ifc_class_image.jpg);
+    clip-path: polygon(0 5%, 105% 0%, 110% 121%, 0% 100%);
+  }
+
+  .hotel-container h2 {
+    font-size: 20px;
+  }
+  .count-timer-ctn {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Creates four equal columns */
+    gap: 10px; /* Optional: Adds spacing between the columns */
+  }
+}
+
+@media screen and (min-width: 340px) and (max-width: 359px) {
+  .navbar {
+    padding: 0.9rem 0.9rem;
+    border-radius: 0;
+    top: 0;
+    background: #01062a;
+  }
+
+  .navbar-nav {
+    margin-top: 20px;
+  }
+
+  .navbar-light .navbar-nav .nav-link {
+    padding: 10px 20px;
+    background: #01062a;
+  }
+
+  .logo {
+    left: 10px;
+  }
+
+  .header__tagline {
+    font-size: 10px;
+  }
+
+  .hero {
+    height: 943px;
+    clip-path: polygon(0 0, 150% 0, 255% 89%, 0% 97%);
+    bottom: 0;
+    overflow-x: hidden;
+    z-index: -9999;
+  }
+
+  .hero-content {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .card-container {
+    position: absolute;
+    width: 266px;
+    height: 352px;
+    top: 44px;
+    left: 32px;
+  }
+
+  .card-container::before {
+    top: 45%;
+    left: 0;
+  }
+
+  .info-card_content {
+    padding: 30px 0;
+    margin: 0px;
+    position: relative;
+  }
+
+  .speaker-wrapper {
+    /* width: 350px; */
+    height: 200px;
+  }
+  .speaker-container {
+    height: 127px;
+    padding: 27px;
+  }
+
+  .speaker-bio {
+    bottom: 25px;
+  }
+
+  .speaker-container img {
+    top: -19px;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .middle-section-banner::before {
+    font-size: 2.5rem;
+    top: -21px;
+    left: 10%;
+    z-index: 999;
+    transform: translate(-7%, -50%);
+    background-size: 84px 50px;
+  }
+
+  .middle-section-banner::after {
+    font-size: 2.5rem;
+    bottom: -13px;
+    left: 0;
+    z-index: 999;
+    transform: translate(194%, 76%) rotate(0deg);
+  }
+
+  .information-section {
+    padding: 0;
+    clip-path: polygon(0 0, 100% 0, 358% 93%, 0% 100%);
+  }
+
+  .about-section {
+    text-align: center;
+    padding: 0 0 40px 0;
+  }
+
+  .about-section h3 {
+    padding: 40px 0 0 0;
+    font-size: 24px;
+    position: relative;
+    bottom: 20px;
+  }
+
+  .about-list-heading h5 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .check-list li {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .about-us-section::before {
+    display: none;
+  }
+
+  .hotel-section {
+    background-image: linear-gradient(135deg, #0b1661d6, #0a1562),
+      url(../images/ifc_class_image.jpg);
+    clip-path: polygon(0 5%, 105% 0%, 110% 121%, 0% 100%);
+  }
+
+  .hotel-container h2 {
+    font-size: 20px;
+  }
+  .count-timer-ctn {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Creates four equal columns */
+    gap: 10px; /* Optional: Adds spacing between the columns */
+  }
+}
+
+@media screen and (min-width: 360px) and (max-width: 375px) {
+  .navbar {
+    padding: 0.9rem 0.9rem;
+    border-radius: 0;
+    top: 0;
+    background: #01062a;
+  }
+
+  .navbar-nav {
+    margin-top: 20px;
+  }
+
+  .navbar-light .navbar-nav .nav-link {
+    padding: 10px 20px;
+    background: #01062a;
+  }
+
+  .logo {
+    left: 10px;
+  }
+
+  .header__tagline {
+    font-size: 10px;
+  }
+
+  .hero {
+    height: 943px;
+    clip-path: polygon(0 0, 150% 0, 255% 89%, 0% 97%);
+    bottom: 0;
+    overflow-x: hidden;
+    z-index: -9999;
+  }
+
+  .hero-content {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .card-container {
+    position: absolute;
+    width: 285px;
+    height: 364px;
+    top: 44px;
+    left: 32px;
+  }
+
+  .card-container::before {
+    top: 45%;
+    left: 0;
+  }
+
+  .info-card_content {
+    padding: 30px 0;
+    margin: 0px;
+    position: relative;
+  }
+
+  .speaker-wrapper {
+    /* width: 350px; */
+    height: 200px;
+  }
+  .speaker-container {
+    height: 127px;
+    padding: 27px;
+  }
+
+  .speaker-container img {
+    top: -19px;
+  }
+
+  .speaker-bio {
+    bottom: 24px;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .middle-section-banner::before {
+    font-size: 2.5rem;
+    top: -21px;
+    left: 10%;
+    z-index: 999;
+    transform: translate(-7%, -50%);
+    background-size: 84px 50px;
+  }
+
+  .middle-section-banner::after {
+    font-size: 2.5rem;
+    bottom: -13px;
+    left: 0;
+    z-index: 999;
+    transform: translate(194%, 76%) rotate(0deg);
+  }
+
+  .information-section {
+    padding: 0;
+    clip-path: polygon(0 0, 100% 0, 358% 93%, 0% 100%);
+  }
+
+  .about-section {
+    text-align: center;
+    padding: 0 0 40px 0;
+  }
+
+  .about-section h3 {
+    padding: 40px 0 0 0;
+    font-size: 24px;
+    position: relative;
+    bottom: 20px;
+  }
+
+  .about-list-heading h5 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .check-list li {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .about-us-section::before {
+    display: none;
+  }
+
+  .hotel-section {
+    background-image: linear-gradient(135deg, #0b1661d6, #0a1562),
+      url(../images/ifc_class_image.jpg);
+    clip-path: polygon(0 5%, 105% 0%, 110% 121%, 0% 100%);
+  }
+
+  .hotel-container h2 {
+    font-size: 20px;
+  }
+  .count-timer-ctn {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Creates four equal columns */
+    gap: 10px; /* Optional: Adds spacing between the columns */
+  }
+}
+
+@media screen and (min-width: 376px) and (max-width: 412px) {
+  .navbar {
+    padding: 0.9rem 0.9rem;
+    border-radius: 0;
+    top: 0;
+    background: #01062a;
+  }
+
+  .navbar-nav {
+    margin-top: 20px;
+  }
+
+  .navbar-light .navbar-nav .nav-link {
+    padding: 10px 20px;
+    background: #01062a;
+  }
+
+  .logo {
+    left: 10px;
+  }
+
+  .header__tagline {
+    font-size: 10px;
+  }
+
+  .hero {
+    height: 943px;
+    clip-path: polygon(0 0, 150% 0, 255% 89%, 0% 97%);
+    bottom: 0;
+    overflow-x: hidden;
+    z-index: -9999;
+  }
+
+  .hero-content {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .card-container {
+    position: absolute;
+    width: 285px;
+    height: 364px;
+    top: 44px;
+    left: 54px;
+  }
+  .card-container::before {
+    top: 45%;
+    left: 0;
+  }
+
+  .info-card_content {
+    padding: 30px 0;
+    margin: 0px;
+    position: relative;
+  }
+
+  .speaker-wrapper {
+    /* width: 350px; */
+    height: 200px;
+  }
+  .speaker-container {
+    height: 145px;
+    padding: 20px;
+  }
+
+  .speaker-bio {
+    bottom: 25px;
+  }
+  .speaker-container img {
+    top: -19px;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .middle-section-banner::before {
+    font-size: 2.5rem;
+    top: -21px;
+    left: 10%;
+    z-index: 999;
+    transform: translate(-7%, -50%);
+    background-size: 84px 50px;
+  }
+
+  .middle-section-banner::after {
+    font-size: 2.5rem;
+    bottom: -13px;
+    left: 0;
+    z-index: 999;
+    transform: translate(194%, 76%) rotate(0deg);
+  }
+
+  .information-section {
+    padding: 0;
+    clip-path: polygon(0 0, 100% 0, 358% 93%, 0% 100%);
+  }
+
+  .about-section {
+    text-align: center;
+    padding: 0 0 40px 0;
+  }
+
+  .about-section h3 {
+    padding: 40px 0 0 0;
+    font-size: 24px;
+    position: relative;
+    bottom: 20px;
+  }
+
+  .about-list-heading h5 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .check-list li {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .about-us-section::before {
+    display: none;
+  }
+
+  .hotel-section {
+    background-image: linear-gradient(135deg, #0b1661d6, #0a1562),
+      url(../images/ifc_class_image.jpg);
+    clip-path: polygon(0 5%, 105% 0%, 110% 121%, 0% 100%);
+  }
+
+  .hotel-container h2 {
+    font-size: 20px;
+  }
+  .count-timer-ctn {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Creates four equal columns */
+    gap: 10px; /* Optional: Adds spacing between the columns */
+  }
+}
+
+@media screen and (min-width: 413px) and (max-width: 575px) {
+  .navbar {
+    padding: 0.9rem 0.9rem;
+    border-radius: 0;
+    top: 0;
+    background: #01062a;
+  }
+
+  .navbar-nav {
+    margin-top: 20px;
+  }
+
+  .navbar-light .navbar-nav .nav-link {
+    padding: 10px 20px;
+    background: #01062a;
+  }
+
+  .logo {
+    left: 10px;
+  }
+
+  .header__tagline {
+    font-size: 10px;
+  }
+
+  .hero {
+    height: 943px;
+    clip-path: polygon(0 0, 150% 0, 255% 89%, 0% 97%);
+    bottom: 0;
+    overflow-x: hidden;
+    z-index: -9999;
+  }
+
+  .hero-content {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .card-container {
+    position: absolute;
+    width: 285px;
+    height: 364px;
+    top: 44px;
+    left: 73px;
+  }
+
+  .card-container::before {
+    top: 45%;
+    left: 0;
+  }
+
+  .info-card_content {
+    padding: 30px 0;
+    margin: 0px;
+    position: relative;
+  }
+
+  .speaker-wrapper {
+    /* width: 350px; */
+    height: 238px;
+  }
+  .speaker-container {
+    height: 186px;
+    padding: 15px;
+  }
+  .speaker-container img {
+    top: -8px;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .middle-section-banner::before {
+    font-size: 2.5rem;
+    top: -21px;
+    left: 10%;
+    z-index: 999;
+    transform: translate(-7%, -50%);
+    background-size: 84px 50px;
+  }
+
+  .middle-section-banner::after {
+    font-size: 2.5rem;
+    bottom: -13px;
+    left: 0;
+    z-index: 999;
+    transform: translate(194%, 76%) rotate(0deg);
+  }
+
+  .information-section {
+    padding: 0;
+    clip-path: polygon(0 0, 100% 0, 358% 93%, 0% 100%);
+  }
+
+  .about-section {
+    text-align: center;
+    padding: 0 0 40px 0;
+  }
+
+  .about-section h3 {
+    padding: 40px 0 0 0;
+    font-size: 24px;
+    position: relative;
+    bottom: 20px;
+  }
+
+  .about-list-heading h5 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .check-list li {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .about-us-section::before {
+    display: none;
+  }
+
+  .hotel-section {
+    background-image: linear-gradient(135deg, #0b1661d6, #0a1562),
+      url(../images/ifc_class_image.jpg);
+    clip-path: polygon(0 5%, 105% 0%, 110% 121%, 0% 100%);
+  }
+
+  .hotel-container h2 {
+    font-size: 20px;
+  }
+  .count-timer-ctn {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Creates four equal columns */
+    gap: 10px; /* Optional: Adds spacing between the columns */
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .navbar {
+    padding: 0.9rem 0.9rem;
+    border-radius: 0;
+    top: 0;
+    background: #01062a;
+  }
+
+  .navbar-nav {
+    margin-top: 20px;
+  }
+
+  .navbar-light .navbar-nav .nav-link {
+    padding: 10px 20px;
+    background: #01062a;
+  }
+
+  .logo {
+    left: 10px;
+  }
+
+  .header__tagline {
+    font-size: 10px;
+  }
+
+  .hero {
+    height: 943px;
+    clip-path: polygon(0 0, 150% 0, 255% 89%, 0% 97%);
+    bottom: 0;
+    overflow-x: hidden;
+    z-index: -9999;
+  }
+
+  .hero-content {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .card-container {
+    position: absolute;
+    width: 285px;
+    height: 364px;
+    top: 44px;
+    left: 32px;
+  }
+
+  .card-container::before {
+    top: 45%;
+    left: 0;
+  }
+
+  .info-card_content {
+    padding: 30px 0;
+    margin: 0px;
+    position: relative;
+  }
+
+  .speaker-wrapper {
+    /* width: 350px; */
+    height: 200px;
+  }
+  .speaker-container {
+    height: 127px;
+    padding: 15px;
+  }
+  .speaker-container img {
+    top: -19px;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .middle-section-banner::before {
+    font-size: 2.5rem;
+    top: -21px;
+    left: 10%;
+    z-index: 999;
+    transform: translate(-7%, -50%);
+    background-size: 84px 50px;
+  }
+
+  .middle-section-banner::after {
+    font-size: 2.5rem;
+    bottom: -13px;
+    left: 0;
+    z-index: 999;
+    transform: translate(194%, 76%) rotate(0deg);
+  }
+
+  .information-section {
+    padding: 0;
+    clip-path: polygon(0 0, 100% 0, 358% 93%, 0% 100%);
+  }
+
+  .about-section {
+    text-align: center;
+    padding: 0 0 40px 0;
+  }
+
+  .about-section h3 {
+    padding: 40px 0 0 0;
+    font-size: 24px;
+    position: relative;
+    bottom: 20px;
+  }
+
+  .about-list-heading h5 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .check-list li {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .about-us-section::before {
+    display: none;
+  }
+
+  .hotel-section {
+    background-image: linear-gradient(135deg, #0b1661d6, #0a1562),
+      url(../images/ifc_class_image.jpg);
+    clip-path: polygon(0 5%, 105% 0%, 110% 121%, 0% 100%);
+  }
+
+  .hotel-container h2 {
+    font-size: 20px;
+  }
+  .count-timer-ctn {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Creates four equal columns */
+    gap: 10px; /* Optional: Adds spacing between the columns */
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .card-container {
+    position: absolute;
+    width: 285px;
+    height: 364px;
+    top: -94px;
+    left: 32px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1119px) {
+}
+
+@media (min-width: 1120px) and (max-width: 1399px) {
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
+}
+
+@media (min-width: 1599px) and (max-width: 1799px) {
+}

@@ -1,0 +1,23 @@
+
+RewriteEngine On
+
+
+#RewriteCond %{HTTPS} off
+#RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+
+RewriteRule ^home index.php [NC,L]
+RewriteRule ^page index-4.php [NC,L]
+
+
+
+#RewriteRule ^home index.php [NC,L]
+
+RewriteRule ^registration registration.php [NC,L]
+RewriteRule ^registered registered.php [NC,L]
+RewriteRule ^backend backend.php [NC,L]
+RewriteRule ^verification verification.php [NC,L]
+RewriteRule   ^status/(.+)$   status.php?code=$1  [L]

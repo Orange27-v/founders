@@ -1,0 +1,58 @@
+
+
+  .form__input {
+    width: 100%;
+  }
+
+  .form__group {
+    margin: 20px 0;
+  }
+
+
+
+  .select2-container--open {
+    z-index: 9999 !important;
+    /* Bring to the front */
+  }
+
+  .select2-container .select2-selection--single {
+    height: 50px !important;
+    padding: 10px;
+    background-color: transparent !important;
+
+
+    padding: 6px 12px;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    position: relative;
+    z-index: 99999;
+  }
+
+  .select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 24px;
+  }
+
+  .select2-container {
+    position: relative;
+    z-index: 999999999 !important;
+  }
+
+  .select2-container--open {
+    position: relative;
+    z-index: 999999999 !important;
+    /* highest priority */
+  }
+
+  .select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #ffffff;
+    line-height: 32px;
+  }
+
+  .navbar {
+    background: #0015bb;
+  }
+
+  .navbar-light .navbar-nav .nav-link {
+    background: transparent;
+  }
+
