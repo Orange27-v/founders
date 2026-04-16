@@ -29,7 +29,7 @@ option {
           <div class="form__content">
             <div class="row">
               <div class="col-12">
-                <h4 class="form__title"> Registration Now </h4>
+                <h4 class="form__title"> Register Now </h4>
               </div>
 
               <div class="col-12 col-md-4">

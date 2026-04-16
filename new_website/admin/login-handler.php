@@ -7,7 +7,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $password = $_POST['password'] ?? '';
 
     if (empty($username) || empty($password)) {
-        header("Location: login?error=Missing Credentials");
+        echo "<script>window.location.href='login?error=Missing Credentials';</script>";
         exit();
     }
 
@@ -26,18 +26,18 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $_SESSION['admin_user'] = $user['admin_id'];
             $_SESSION['admin_status'] = $user['status'];
             
-            header("Location: dashboard");
+            echo "<script>window.location.href='dashboard';</script>";
             exit();
         } else {
-            header("Location: login?error=Invalid Password");
+            echo "<script>window.location.href='login?error=Invalid Password';</script>";
             exit();
         }
     } else {
-        header("Location: login?error=User Not Found");
+        echo "<script>window.location.href='login?error=User Not Found';</script>";
         exit();
     }
 } else {
-    header("Location: login");
+    echo "<script>window.location.href='login';</script>";
     exit();
 }
 ?>

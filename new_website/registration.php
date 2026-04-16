@@ -1,7 +1,7 @@
 <?php include "includes/header.php"; ?>
 
 <!-- Redesigned Registration Hub: Split-Screen Architecture (Final Polish) -->
-<section class="min-h-screen bg-slate-50 flex items-center justify-center pt-40 pb-20 px-6">
+<section class="min-h-screen bg-section flex items-center justify-center pt-40 pb-20 px-6">
     <div class="max-w-6xl w-full bg-white rounded-[12px] shadow-evenza overflow-hidden flex flex-col lg:flex-row min-h-[850px] animate-fade-in border border-indigo/5">
         
         <!-- Left: Apostolic Sidebar (Patterned) -->
@@ -16,9 +16,9 @@
 
             <!-- Content Area -->
             <div class="mb-20">
-                <span class="text-white/40 text-[9px] font-black uppercase tracking-[0.5em] mb-6 block leading-loose">The Takeover Generation</span>
+                <span class="text-white/40 text-[9px] font-black uppercase tracking-[0.2em] mb-6 block leading-loose">The International Founders</span>
                 <h2 class="text-2xl md:text-3xl lg:text-4xl text-white font-heading font-black tracking-tighter leading-[0.9] uppercase ">
-                    Territorial <br><span class="text-indigo">Enlargement</span>
+                    Conference <br><span class="text-indigo">2026</span>
                 </h2>
                 <div class="mt-8 flex items-center gap-3">
                     <div class="h-[1px] w-8 bg-indigo/30"></div>
@@ -130,7 +130,7 @@
                     <div id="registration-root"></div>
                 </div>
 
-                <div class="mt-12 text-center lg:text-left pt-8 border-t border-slate-50">
+                <div class="mt-12 text-center lg:text-left pt-8 border-t border-indigo/5">
                     <p class="text-[9px] text-midnight/20 font-black uppercase tracking-[0.3em] leading-relaxed">
                         Secure Transmission 256-bit <i class="fas fa-shield-halved ml-2 opacity-30"></i>
                     </p>

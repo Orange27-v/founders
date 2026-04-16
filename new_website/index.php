@@ -37,37 +37,106 @@ include "includes/header.php";
         <div class="absolute inset-0 transition-opacity duration-1000 opacity-0" data-slide="3">
             <img src="assets/img/slider/hero-bg-3.jpg" class="w-full h-full object-cover scale-105" alt="Background 4">
         </div>
+        <!-- Dual Angled Shutter Reveal Layer - Optimized for Mobile Performance -->
+        <style>
+            .shutter {
+                transition-property: all;
+                transition-timing-function: cubic-bezier(0.65, 0, 0.35, 1);
+                will-change: transform;
+                z-index: 20;
+            }
+            #shutter-1 {
+                clip-path: polygon(0 0, 100% 0, 0 85%);
+                transition-duration: 1500ms;
+            }
+            #shutter-2 {
+                clip-path: polygon(100% 100%, 0 100%, 100% 15%);
+                transition-duration: 1500ms;
+            }
+            .shutter {
+                transition-property: transform;
+                transition-timing-function: cubic-bezier(0.65, 0, 0.35, 1);
+                will-change: transform;
+                z-index: 50;
+            }
+            @media (max-width: 768px) {
+                #shutter-1, #shutter-2 {
+                    transition-duration: 800ms;
+                }
+                #shutter-1 {
+                    clip-path: polygon(0 0, 100% 0, 0 60%); 
+                }
+                #shutter-2 {
+                    clip-path: polygon(100% 100%, 0 100%, 100% 40%);
+                }
+            }
+            @media (max-width: 480px) {
+                #shutter-1, #shutter-2 {
+                    transition-duration: 600ms;
+                }
+                #shutter-1 {
+                    clip-path: polygon(0 0, 100% 0, 0 35%); 
+                }
+                #shutter-2 {
+                    clip-path: polygon(100% 100%, 0 100%, 100% 65%);
+                }
+            }
+            @media (max-width: 390px) {
+                #shutter-1, #shutter-2 { transition-duration: 550ms; }
+                #shutter-1 { clip-path: polygon(0 0, 100% 0, 0 30%); }
+                #shutter-2 { clip-path: polygon(100% 100%, 0 100%, 100% 70%); }
+            }
+            @media (max-width: 360px) {
+                #shutter-1, #shutter-2 { transition-duration: 500ms; }
+                #shutter-1 { clip-path: polygon(0 0, 100% 0, 0 25%); }
+                #shutter-2 { clip-path: polygon(100% 100%, 0 100%, 100% 75%); }
+            }
+        </style>
+        <div id="shutter-1" class="absolute inset-0 bg-gradient-to-br from-midnight via-[#00645a] to-[#00d09c] shutter" style="transform: translate3d(-100%, -100%, 0);"></div>
+        <div id="shutter-2" class="absolute inset-0 bg-gradient-to-tl from-midnight via-[#00d09c] to-[#00645a] shutter" style="transform: translate3d(100%, 100%, 0);"></div>
+
         <div class="absolute inset-0 bg-midnight/30 z-10"></div>
     </div>
 
     <!-- Dynamic Ambient Glows -->
     <div class="absolute top-0 right-0 w-[400px] md:w-[800px] h-[400px] md:h-[800px] bg-indigo/20 rounded-full blur-[100px] md:blur-[160px] -translate-y-1/2 translate-x-1/2 opacity-60"></div>
 
-    <div class="max-w-7xl mx-auto px-6 relative z-10 text-center w-full">
-        <!-- Micro-Scale Participation Badge: Brought Down with mt-12 -->
-        <div class="inline-flex items-center gap-4 bg-white/5 border border-white/10 px-4 py-1.5 rounded-premium mt-12 mb-10 animate-fade-in backdrop-blur-xl">
-            <div class="flex -space-x-3">
-                <img src="assets/images/participants/avatar-1.png" alt="Participant" class="w-7 h-7 rounded-full border border-midnight bg-indigo shadow-xl">
-                <img src="assets/images/participants/avatar-2.png" alt="Participant" class="w-7 h-7 rounded-full border border-midnight bg-violet shadow-xl">
-                <img src="assets/images/participants/avatar-3.png" alt="Participant" class="w-7 h-7 rounded-full border border-midnight bg-indigo shadow-xl">
-                <img src="assets/images/participants/avatar-4.png" alt="Participant" class="w-7 h-7 rounded-full border border-midnight bg-violet shadow-xl">
-            </div>
-            <div class="flex flex-col items-start pr-2">
-                <span class="text-white text-[9px] font-black tracking-tighter uppercase">Join 5,000+</span>
-                <span class="text-white/40 text-[7px] uppercase tracking-[0.2em] font-bold">Global Participants</span>
+    <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10 text-center w-full">
+        <!-- Primary Branding Stack -->
+        <div class="mb-8 md:mb-12 animate-fade-in">
+                <span class="text-white/40 text-[10px] md:text-[14px] font-black tracking-[0.4em] uppercase mb-4 block animate-fade-in">The International Founders Conference</span>
+            <h1 class="text-4xl sm:text-7xl md:text-[100px] lg:text-[140px] font-heading font-black text-white uppercase tracking-tighter leading-none inline-block">
+                IFC <span style="background: linear-gradient(135deg, #00645a 15%, #00d09c 85%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">2026</span>
+            </h1>
+        </div>
+
+        <!-- Conference Theme Badge (Secondary Layer) -->
+        <div class="flex justify-center mb-8 md:mb-12">
+            <div class="inline-flex items-center gap-3 bg-indigo/10 border border-indigo/20 px-5 py-2.5 rounded-premium backdrop-blur-xl">
+                <i class="fas fa-location-dot text-indigo text-[10px]"></i>
+                <span class="text-indigo text-[9px] font-black uppercase tracking-[0.3em]">1 Chronicles 4:10 (ERV)</span>
+                <span class="text-white/20 text-[10px]">|</span>
+                <span class="text-white/60 text-[9px] font-black uppercase tracking-[0.2em]">Give Me More Land</span>
             </div>
         </div>
 
-        <h1 class="text-2xl md:text-3xl lg:text-4xl font-heading font-black leading-[1.25] md:leading-[1.05] text-white mb-8 tracking-tight max-w-6xl mx-auto min-h-[4rem] md:min-h-0">
-            <span id="typing-text">Birthing place of giants and the takeover generation.</span>
-            <span class="border-r-2 border-indigo animate-pulse ml-1">&nbsp;</span>
-        </h1>
-        
-        <p class="text-base md:text-xl text-white/80 mb-12 md:mb-16 max-w-3xl mx-auto font-body font-light leading-relaxed">
-            The apostolic arrowhead for founders in ministry and business. A generational encounter for alignment, direction, and total story-shifting transformation.
+        <div class="max-w-4xl mx-auto mb-10 md:mb-14">
+            <h3 class="text-base md:text-2xl font-heading font-black text-white uppercase tracking-widest leading-none mb-6">
+                <span class="text-indigo">Theme:</span> Territorial Enlargement
+            </h3>
+            <div class="min-h-[3rem] flex items-center justify-center">
+                <h4 class="text-base md:text-xl font-heading font-black text-white/70">
+                    <span id="typing-text">Birthing place of giants and the takeover generation.</span>
+                    <span class="border-r-2 border-indigo animate-pulse ml-1">&nbsp;</span>
+                </h4>
+            </div>
+        </div>
+
+        <p class="text-[13px] md:text-base text-white/40 mb-12 md:mb-16 max-w-2xl mx-auto font-body font-light leading-relaxed uppercase tracking-widest">
+            A God-ordained gathering for founders and pioneers to receive apostolic strategies that expand territory and shift stories.
         </p>
 
-        <div class="flex flex-col sm:flex-row gap-6 justify-center mb-16 md:mb-28 px-6">
+        <div class="flex flex-col sm:flex-row gap-6 justify-center mb-16 md:mb-28 px-4 md:px-6">
             <a href="registration.php" class="evenza-btn !px-12 !py-4 md:!py-5 bg-grad-evenza !rounded-[4px] inline-flex items-center justify-center">
                 Register Now <i class="fas fa-arrow-right-long text-[10px] ml-4"></i>
             </a>
@@ -98,14 +167,16 @@ include "includes/header.php";
 </section>
 
 <!-- Scrolling Ticker Bar -->
-<div class="bg-indigo py-4 md:py-6 overflow-hidden border-y border-white/10 relative z-20">
+<div class="bg-midnight py-4 md:py-6 overflow-hidden border-y border-white/10 relative z-20">
     <div class="flex whitespace-nowrap animate-slider-x items-center gap-10 md:gap-20">
         <?php for($i=0; $i<6; $i++): ?>
         <span class="text-white text-[9px] md:text-[10px] font-black uppercase tracking-[0.4em] md:tracking-[0.5em] flex items-center gap-4 md:gap-8">
-            <i class="fas fa-globe text-violet"></i> Global Impact
-            <i class="fas fa-star text-violet"></i> Future Leaders
-            <i class="fas fa-hammer text-violet"></i> Community Builders
-            <i class="fas fa-sync text-violet"></i> Lasting Change
+            <i class="fas fa-location-dot text-indigo"></i> Territorial Enlargement
+            <i class="fas fa-expand-arrows-alt text-indigo"></i> Give Me More Land
+            <i class="fas fa-crown text-indigo"></i> 1 Chronicles 4:10
+            <i class="fas fa-globe text-indigo"></i> Apostolic Expansion
+            <i class="fas fa-fire text-indigo"></i> July 13&ndash;16, 2026
+            <i class="fas fa-map-marker-alt text-indigo"></i> Master&rsquo;s City, Delta State
         </span>
         <?php endfor; ?>
     </div>
@@ -136,8 +207,8 @@ include "includes/header.php";
             <!-- Tabbed Interface Stub -->
             <div class="space-y-8 md:space-y-10">
                 <div class="flex flex-wrap gap-4 border-b border-indigo/10 pb-2">
-                    <button class="px-6 md:px-8 py-3 bg-indigo text-white rounded-[4px] text-[9px] md:text-[10px] font-black uppercase tracking-widest transition-all">Our Mandate</button>
-                    <button class="px-6 md:px-8 py-3 bg-mist/50 text-indigo/40 rounded-[4px] text-[9px] md:text-[10px] font-black uppercase tracking-widest hover:bg-mist transition-all transition-all">Prophetic atmosphere</button>
+                    <button class="px-6 md:px-8 py-3 bg-indigo text-midnight rounded-[4px] text-[9px] md:text-[10px] font-black uppercase tracking-widest transition-all">Our Mandate</button>
+                    <button class="px-6 md:px-8 py-3 bg-section/50 text-indigo/40 rounded-[4px] text-[9px] md:text-[10px] font-black uppercase tracking-widest hover:bg-section transition-all transition-all">Prophetic atmosphere</button>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 md:gap-10">
                     <div class="flex items-start gap-6">
@@ -155,7 +226,7 @@ include "includes/header.php";
                         </div>
                     </div>
                 </div>
-                <a href="registration.php" class="evenza-btn !px-10 md:!px-12 !py-4 md:!py-5 !rounded-[4px] inline-block">Registration Now</a>
+                <a href="registration.php" class="evenza-btn !px-10 md:!px-12 !py-4 md:!py-5 !rounded-[4px] inline-block">Register Now</a>
             </div>
         </div>
     </div>
@@ -167,7 +238,7 @@ include "includes/header.php";
         <img src="assets/img/slider/hero-bg.jpg" class="w-full h-full object-cover opacity-20 grayscale brightness-75" alt="Convener Background">
     </div>
     
-    <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
         <div class="grid lg:grid-cols-2 gap-20 md:gap-24 items-center">
             <div class="space-y-8 md:space-y-10 order-2 lg:order-1">
                 <span class="text-indigo text-[10px] font-black uppercase tracking-[0.4em] block">The Convener's Note</span>
@@ -184,7 +255,8 @@ include "includes/header.php";
                     </div>
                     <div>
                         <h4 class="text-white font-heading font-black text-lg md:text-xl uppercase tracking-tighter">Pst. Korede Komaiya</h4>
-                        <p class="text-indigo text-[10px] uppercase font-black tracking-widest mt-2">Convener, IFC 2026</p>
+                        <p class="text-white/50 font-heading font-black text-base md:text-lg uppercase tracking-tighter">&amp; Pst. Esther Komaiya</p>
+                        <p class="text-indigo text-[10px] uppercase font-black tracking-widest mt-2">Hosts, IFC 2026</p>
                     </div>
                 </div>
             </div>
@@ -203,76 +275,32 @@ include "includes/header.php";
 <section class="py-20 md:py-32 bg-white overflow-hidden" id="speakers">
     <div class="mb-16 md:mb-24 text-center">
         <span class="text-indigo text-[10px] font-black uppercase tracking-[0.4em] mb-6 block">Kingdom Generals</span>
-        <h2 class="text-3xl md:text-5xl text-midnight font-heading font-black tracking-tighter uppercase">Impartation from Global <br><span class="text-indigo">Apostolic Leaders</span></h2>
+        <h2 class="text-2xl md:text-5xl text-midnight font-heading font-black tracking-tighter uppercase">Impartation from Global <br><span class="text-indigo">Apostolic Leaders</span></h2>
     </div>
 
     <?php include "includes/data_speakers.php"; ?>
     
-    <div class="relative space-y-12">
-        <!-- Masking Gradients -->
-        <div class="absolute inset-y-0 left-0 w-20 md:w-40 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none"></div>
-        <div class="absolute inset-y-0 right-0 w-20 md:w-40 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none"></div>
-
-        <!-- Mobile Scroll Guide Overlay -->
-        <div id="mobile-scroll-guide" class="md:hidden absolute inset-0 z-20 flex items-center justify-center pointer-events-none transition-opacity duration-700 opacity-0">
-            <div class="bg-midnight/60 backdrop-blur-md px-6 py-4 rounded-full border border-white/20 shadow-2xl flex items-center gap-4 animate-bounce">
-                <i class="fas fa-arrow-left-long text-white/40 text-xs"></i>
-                <span class="text-white text-[10px] font-black uppercase tracking-[0.2em]">Scroll / Slide Left or Right</span>
-                <i class="fas fa-arrow-right-long text-white/40 text-xs"></i>
-            </div>
-        </div>
-
-        <!-- Row 1: Move Left (First 6) -->
-        <div id="scroll-row-1" class="overflow-x-auto scrollbar-hide md:overflow-visible pb-4 md:pb-0">
-            <div class="flex gap-0 md:animate-slider-x-slow whitespace-nowrap items-start">
-            <?php 
-            $row1 = array_slice($speakers, 0, 6);
-            $loopRow1 = array_merge($row1, $row1, $row1);
-            foreach($loopRow1 as $s): 
-            ?>
-            <div class="w-[260px] md:w-[300px] shrink-0 group cursor-pointer" onclick="openSpeaker(<?php echo htmlspecialchars(json_encode($s)); ?>)">
-                <div class="aspect-[3/4] overflow-hidden bg-slate-50 relative mb-8 shadow-evenza transition-transform duration-500 group-hover:scale-[1.02] rounded-none">
+    <div class="max-w-7xl mx-auto px-4 md:px-6">
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-y-16 gap-x-8">
+            <?php foreach($speakers as $s): ?>
+            <div class="group cursor-pointer" onclick="openSpeaker(<?php echo htmlspecialchars(json_encode($s)); ?>)">
+                <div class="aspect-[3/4] overflow-hidden bg-section relative mb-6 shadow-evenza transition-transform duration-500 group-hover:scale-[1.02] rounded-none">
                     <img src="<?php echo $s['image']; ?>" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" onerror="this.src='https://via.placeholder.com/600x800'">
                     <div class="absolute inset-0 bg-indigo/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                        <span class="bg-indigo text-white text-[9px] font-black uppercase tracking-widest px-4 py-2 translate-y-4 group-hover:translate-y-0 transition-all">View Info</span>
+                        <span class="bg-indigo text-midnight text-[9px] font-black uppercase tracking-widest px-4 py-2 translate-y-4 group-hover:translate-y-0 transition-all">View Info</span>
                     </div>
                 </div>
-                <div class="px-4 text-center">
-                    <h4 class="text-lg md:text-xl font-heading font-black text-midnight mb-1 truncate whitespace-normal"><?php echo $s['name']; ?></h4>
-                    <p class="text-[8px] md:text-[9px] font-black text-indigo uppercase tracking-[0.2em] whitespace-normal"><?php echo $s['ministry']; ?></p>
+                <div class="text-center">
+                    <h4 class="text-base md:text-lg font-heading font-black text-midnight mb-1 truncate whitespace-normal leading-tight"><?php echo $s['name']; ?></h4>
+                    <p class="text-[8px] font-black text-indigo uppercase tracking-[0.2em] whitespace-normal"><?php echo $s['ministry']; ?></p>
                 </div>
             </div>
             <?php endforeach; ?>
         </div>
-    </div>
-
-        <!-- Row 2: Move Right (Balance) -->
-        <div id="scroll-row-2" class="overflow-x-auto scrollbar-hide md:overflow-visible pb-4 md:pb-0">
-            <div class="flex gap-0 md:animate-slider-x-slow-reverse whitespace-nowrap items-start">
-            <?php 
-            $row2 = array_slice($speakers, 6);
-            $loopRow2 = array_merge($row2, $row2, $row2);
-            foreach($loopRow2 as $s): 
-            ?>
-            <div class="w-[260px] md:w-[300px] shrink-0 group cursor-pointer" onclick="openSpeaker(<?php echo htmlspecialchars(json_encode($s)); ?>)">
-                <div class="aspect-[3/4] overflow-hidden bg-slate-50 relative mb-8 shadow-evenza transition-transform duration-500 group-hover:scale-[1.02] rounded-none">
-                    <img src="<?php echo $s['image']; ?>" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" onerror="this.src='https://via.placeholder.com/600x800'">
-                    <div class="absolute inset-0 bg-indigo/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                        <span class="bg-indigo text-white text-[9px] font-black uppercase tracking-widest px-4 py-2 translate-y-4 group-hover:translate-y-0 transition-all">View Info</span>
-                    </div>
-                </div>
-                <div class="px-4 text-center">
-                    <h4 class="text-lg md:text-xl font-heading font-black text-midnight mb-1 truncate whitespace-normal"><?php echo $s['name']; ?></h4>
-                    <p class="text-[8px] md:text-[9px] font-black text-indigo uppercase tracking-[0.2em] whitespace-normal"><?php echo $s['ministry']; ?></p>
-                </div>
-            </div>
-            <?php endforeach; ?>
-        </div>
-    </div>
     </div>
 
     <!-- Hidden Speaker Detail Area (Initially Not Visible) -->
-    <div id="speakerDetail" class="max-h-0 opacity-0 overflow-hidden transition-all duration-700 ease-in-out bg-slate-50 border-t border-indigo/5">
+    <div id="speakerDetail" class="max-h-0 opacity-0 overflow-hidden transition-all duration-700 ease-in-out bg-section border-t border-indigo/5">
         <div class="max-w-7xl mx-auto px-6 py-20">
             <div class="grid lg:grid-cols-2 gap-20 items-center">
                 <div class="relative">
@@ -319,113 +347,14 @@ include "includes/header.php";
         detail.classList.remove('max-h-[2000px]', 'opacity-100');
         detail.classList.add('max-h-0', 'opacity-0');
     }
-
-    // Manual Infinite Scroll Logic for Mobile
-    function initManualInfiniteScroll(containerId) {
-        const container = document.getElementById(containerId);
-        if (!container) return;
-
-        const isMobile = () => window.innerWidth < 768;
-        
-        // Initial centering (start in the second set)
-        const centerPos = () => {
-            if (isMobile()) {
-                container.scrollLeft = container.scrollWidth / 3;
-            }
-        };
-        
-        window.addEventListener('load', centerPos);
-        window.addEventListener('resize', centerPos);
-        centerPos();
-
-        container.addEventListener('scroll', () => {
-            if (!isMobile()) return;
-
-            const scrollWidth = container.scrollWidth;
-            const clientWidth = container.clientWidth;
-            const singleSetWidth = Math.round(scrollWidth / 3);
-            const scrollLeft = container.scrollLeft;
-            const maxScroll = scrollWidth - clientWidth;
-
-            // Edge-Detection Snapping: Only jump when hitting the physical boundaries.
-            // This ensures the user 'gets to the end' of the runway before the silent loop reset.
-            if (scrollLeft >= maxScroll - 20) {
-                container.style.scrollBehavior = 'auto';
-                container.scrollLeft = scrollLeft - singleSetWidth;
-            } 
-            else if (scrollLeft <= 20) {
-                container.style.scrollBehavior = 'auto';
-                container.scrollLeft = scrollLeft + singleSetWidth;
-            }
-        });
-    }
-
-    initManualInfiniteScroll('scroll-row-1');
-    initManualInfiniteScroll('scroll-row-2');
-    initManualInfiniteScroll('scroll-row-hotels');
-
-    // Hotel Navigation Logic
-    function scrollHotels(direction) {
-        const container = document.getElementById('scroll-row-hotels');
-        const scrollAmount = 350; 
-        
-        // Pause the auto-animation if requested to allow manual control
-        const flexBox = container.querySelector('.flex');
-        if (flexBox) flexBox.style.animationPlayState = 'paused';
-
-        if (direction === 'left') {
-            container.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
-        } else {
-            container.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-        }
-    }
-
-    // Mobile Guide Dismissal (Timer + Interaction)
-    const guide = document.getElementById('mobile-scroll-guide');
-    const speakersSection = document.getElementById('speakers');
-    const guideDuration = 5000; // Reset to 5s as per local state
-
-    const dismissGuide = () => {
-        if (guide && !guide.classList.contains('opacity-0')) {
-            guide.classList.add('opacity-0');
-            setTimeout(() => { if(guide.parentNode) guide.remove(); }, 1000);
-            document.getElementById('scroll-row-1')?.removeEventListener('scroll', dismissGuide);
-            document.getElementById('scroll-row-2')?.removeEventListener('scroll', dismissGuide);
-        }
-    };
-
-    // Intersection Observer: Only show and start timer when section is reached
-    if (guide && speakersSection && 'IntersectionObserver' in window) {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    // Show guide (Fade in)
-                    guide.classList.remove('opacity-0');
-                    guide.classList.add('opacity-100');
-                    
-                    // Start auto-dismiss timer AFTER it enters view
-                    setTimeout(dismissGuide, guideDuration);
-                    
-                    // Stop watching once shown
-                    observer.unobserve(speakersSection);
-                }
-            });
-        }, { threshold: 0.3 }); // Trigger when 30% visible
-
-        observer.observe(speakersSection);
-    }
-
-    // Interaction dismissal
-    document.getElementById('scroll-row-1')?.addEventListener('scroll', dismissGuide, { passive: true });
-    document.getElementById('scroll-row-2')?.addEventListener('scroll', dismissGuide, { passive: true });
 </script>
 
 <!-- [SECTION 04] Core Mandate: Feature Matrix -->
-<section class="py-20 md:py-32 bg-slate-50 relative overflow-hidden" id="about">
-    <div class="max-w-7xl mx-auto px-6">
+<section class="py-20 md:py-32 bg-section relative overflow-hidden" id="about">
+    <div class="max-w-7xl mx-auto px-4 md:px-6">
         <div class="mb-16 md:mb-24 text-center">
             <span class="text-indigo text-[10px] font-black uppercase tracking-[0.4em] mb-4 md:mb-6 block">Strategic Impartation</span>
-            <h2 class="text-3xl md:text-5xl text-midnight font-heading font-black tracking-tighter leading-tight md:leading-none uppercase">High-voltage encounter for <br><span class="text-indigo">Territorial Pioneers</span></h2>
+            <h2 class="text-2xl md:text-5xl text-midnight font-heading font-black tracking-tighter leading-tight md:leading-none uppercase">High-voltage encounter for <br><span class="text-indigo">Territorial Pioneers</span></h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
@@ -438,7 +367,7 @@ include "includes/header.php";
             ];
             foreach($pillars as $p):
             ?>
-            <div class="p-8 md:p-12 glass-card hover:bg-indigo hover:translate-y-[-10px] transition-all duration-500 group">
+            <div class="p-8 md:p-12 glass-card hover:bg-midnight hover:translate-y-[-10px] transition-all duration-500 group">
                 <div class="w-14 md:w-16 h-14 md:h-16 bg-indigo/10 text-indigo rounded-premium flex items-center justify-center text-xl md:text-2xl mb-8 md:mb-10 group-hover:bg-white group-hover:text-indigo transition-colors shadow-sm">
                     <i class="fas fa-<?php echo $p['icon']; ?>"></i>
                 </div>
@@ -451,10 +380,9 @@ include "includes/header.php";
     </div>
 </section>
 
-
 <!-- Section Expansion: Global Impact (Marketplace & Governance) -->
 <section class="py-20 md:py-40 bg-midnight relative overflow-hidden" id="insurgency">
-    <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
         <div class="grid lg:grid-cols-2 gap-20 md:gap-32 items-center">
             <div>
                 <span class="text-indigo text-[10px] font-black uppercase tracking-[0.4em] mb-6 block">Beyond The Walls</span>
@@ -490,7 +418,7 @@ include "includes/header.php";
             <span class="text-indigo text-[10px] font-black uppercase tracking-[0.4em] mb-6 block">Apostolic Precision</span>
             <h2 class="text-4xl md:text-6xl text-midnight font-heading font-black tracking-tighter mb-12">Winning Conversations:<br><span class="text-indigo">Decoding Your Burdens</span></h2>
             
-            <div class="relative p-12 md:p-20 bg-slate-50 rounded-premium border border-indigo/5 shadow-evenza">
+            <div class="relative p-12 md:p-20 bg-section rounded-premium border border-indigo/5 shadow-evenza">
                 <i class="fas fa-quote-left text-indigo text-5xl md:text-7xl opacity-5 absolute top-10 left-10"></i>
                 <p class="text-midnight/60 text-xl md:text-2xl font-light italic leading-relaxed relative z-10">
                     "These were not ordinary answers, they were prophetic downloads, heaven-crafted and tailor-made for those navigating the complex tensions of ministry, purpose, leadership, and legacy."
@@ -505,9 +433,9 @@ include "includes/header.php";
 </section>
 
 <!-- Section Expansion: Global Impact (33+ Languages) -->
-<section class="py-20 md:py-32 bg-indigo relative overflow-hidden" id="global-impact">
+<section class="py-20 md:py-32 bg-midnight relative overflow-hidden" id="global-impact">
     <div class="absolute inset-0 bg-grad-evenza opacity-90"></div>
-    <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-20 items-center">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10 grid lg:grid-cols-2 gap-20 items-center">
         <div class="text-center lg:text-left">
             <h2 class="text-5xl md:text-8xl text-white font-heading font-black tracking-tighter uppercase leading-[0.9]">Global <br>Pivot.</h2>
             <p class="text-white/80 text-lg md:text-xl font-light mt-8 max-w-xl mx-auto lg:mx-0">
@@ -529,28 +457,39 @@ include "includes/header.php";
 
 <!-- [SECTION 05] Strategic Roadmap: Conference Schedule -->
 <section class="py-20 md:py-40 bg-white overflow-hidden" id="schedule">
-    <div class="max-w-7xl mx-auto px-6">
+    <div class="max-w-7xl mx-auto px-4 md:px-6">
         <div class="mb-16 md:mb-32 text-center">
             <span class="text-indigo text-[10px] font-black uppercase tracking-[0.4em] mb-4 md:mb-6 block">The Timeline</span>
             <h2 class="text-4xl md:text-6xl text-midnight font-heading font-black tracking-tighter leading-tight md:leading-none">Prepare with Intention: <br><span class="text-indigo">Daily Schedule</span></h2>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-10">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
             <?php
             $schedule = [
-                ['day' => 'Mon, 13th July', 'time' => '4 PM', 'title' => 'The Convergence', 'desc' => 'Birthing Place Opening.'],
-                ['day' => 'Tue, 14th July', 'time' => '8 AM & 4 PM', 'title' => 'Syndicate Session', 'desc' => 'Practical Ministry Ropes.'],
-                ['day' => 'Wed, 15th July', 'time' => '8 AM & 4 PM', 'title' => 'Fresh Fire Service', 'desc' => 'Supernatural Impartation.'],
-                ['day' => 'Thu, 16th July', 'time' => '8 AM & 4 PM', 'title' => 'Final Impartation', 'desc' => 'Territorial Commissioning.']
+                /* Main Conference Days */
+                ['day' => 'Mon, 13th July', 'time' => '4 PM', 'title' => 'The Convergence', 'desc' => 'Birthing Place Opening — the conference begins.', 'special' => false],
+                ['day' => 'Tue, 14th July', 'time' => '8 AM & 4 PM', 'title' => 'Syndicate Session', 'desc' => 'Practical ministry ropes for founders in every domain.', 'special' => false],
+                ['day' => 'Wed, 15th July', 'time' => '8 AM & 4 PM', 'title' => 'Fresh Fire Service', 'desc' => 'Supernatural impartation and apostolic fire.', 'special' => false],
+                ['day' => 'Thu, 16th July', 'time' => '8 AM & 4 PM', 'title' => 'Impartation', 'desc' => 'Territorial commissioning and final impartation.', 'special' => false],
+                /* Special Dedication Events */
+                ['day' => 'Fri, 17th July', 'time' => '11 AM', 'title' => 'Dedication of Dreamland', 'desc' => "Consecration of the apostolic headquarters — Master's City, Dreamland.", 'special' => true],
+                ['day' => 'Sun, 19th July', 'time' => '7 AM & 9 AM', 'title' => 'Dedication Thanksgiving', 'desc' => "Dedication Thanksgiving of Dreamland, Master's City.", 'special' => true],
             ];
             foreach($schedule as $item):
+                /* Standard items: teal border/indigo text. Special items: amber border/amber text. */
+                $borderClass  = $item['special'] ? 'border-amber-400/30 hover:border-amber-400' : 'border-indigo/10 hover:border-indigo';
+                $badgeBg      = $item['special'] ? 'bg-amber-50'      : 'bg-indigo/5';
+                $badgeText    = $item['special'] ? 'text-amber-600'   : 'text-indigo';
+                $labelText    = $item['special'] ? 'text-amber-500'   : 'text-indigo';
+                $specialTag   = $item['special'] ? '<span class="inline-flex items-center gap-1.5 text-[8px] font-black uppercase tracking-widest text-amber-500 mb-4"><i class="fas fa-star text-[7px]"></i> Special Event</span>' : '';
             ?>
-            <div class="p-8 md:p-10 border border-indigo/10 rounded-premium hover:border-indigo transition-all group bg-white">
-                <span class="text-[9px] md:text-[10px] font-black text-indigo uppercase tracking-[0.3em] block mb-6"><?php echo $item['day']; ?></span>
+            <div class="p-8 md:p-10 border <?php echo $borderClass; ?> rounded-premium transition-all group bg-white">
+                <?php echo $specialTag; ?>
+                <span class="text-[9px] md:text-[10px] font-black <?php echo $labelText; ?> uppercase tracking-[0.3em] block mb-4"><?php echo $item['day']; ?></span>
                 <h4 class="text-lg md:text-xl font-heading font-black text-midnight mb-4"><?php echo $item['title']; ?></h4>
                 <p class="text-midnight/40 text-[13px] md:text-sm mb-6"><?php echo $item['desc']; ?></p>
-                <div class="bg-indigo/5 px-6 py-3 rounded-premium inline-block">
-                    <span class="text-[10px] font-black text-indigo uppercase tracking-widest"><?php echo $item['time']; ?></span>
+                <div class="<?php echo $badgeBg; ?> px-6 py-3 rounded-premium inline-block">
+                    <span class="text-[10px] font-black <?php echo $badgeText; ?> uppercase tracking-widest"><?php echo $item['time']; ?></span>
                 </div>
             </div>
             <?php endforeach; ?>
@@ -564,7 +503,7 @@ include "includes/header.php";
         <div class="absolute inset-0 bg-gradient-to-b from-midnight/60 via-midnight/30 to-midnight/60"></div>
     </div>
 
-    <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
         <div class="max-w-3xl">
             <span class="text-indigo text-[10px] font-black uppercase tracking-[0.4em] mb-6 block">A Prophetic Milestone</span>
             <h2 class="text-4xl md:text-7xl text-white font-heading font-black tracking-tighter leading-[0.9] uppercase mb-8">
@@ -578,7 +517,7 @@ include "includes/header.php";
                 <!-- Dedication Card -->
                 <div class="p-8 bg-white/5 backdrop-blur-xl border border-white/10 rounded-premium group hover:bg-white/10 transition-all">
                     <div class="flex items-center gap-4 mb-6">
-                        <div class="w-12 h-12 rounded-full bg-indigo/20 flex items-center justify-center text-indigo group-hover:bg-indigo group-hover:text-white transition-all">
+                        <div class="w-12 h-12 rounded-full bg-indigo/20 flex items-center justify-center text-indigo group-hover:bg-indigo group-hover:text-midnight transition-all">
                             <i class="fas fa-church"></i>
                         </div>
                         <span class="text-white/40 text-[9px] font-black uppercase tracking-widest">Dedication Service</span>
@@ -590,7 +529,7 @@ include "includes/header.php";
                 <!-- Thanksgiving Card -->
                 <div class="p-8 bg-white/5 backdrop-blur-xl border border-white/10 rounded-premium group hover:bg-white/10 transition-all">
                     <div class="flex items-center gap-4 mb-6">
-                        <div class="w-12 h-12 rounded-full bg-violet/20 flex items-center justify-center text-violet group-hover:bg-violet group-hover:text-white transition-all">
+                        <div class="w-12 h-12 rounded-full bg-violet/20 flex items-center justify-center text-violet group-hover:bg-violet group-hover:text-midnight transition-all">
                             <i class="fas fa-hands-praying"></i>
                         </div>
                         <span class="text-white/40 text-[9px] font-black uppercase tracking-widest">Thanksgiving Service</span>
@@ -611,55 +550,42 @@ include "includes/header.php";
 </section>
 
 <!-- [SECTION 06] Global Lodging: Partner Accommodations -->
-<section class="py-20 md:py-32 bg-slate-50 relative overflow-hidden" id="lodging">
-    <div class="max-w-7xl mx-auto px-6">
+<section class="py-20 md:py-32 bg-section relative overflow-hidden" id="lodging">
+    <div class="max-w-7xl mx-auto px-4 md:px-6">
         <div class="mb-16 md:mb-24 text-center">
             <span class="text-indigo text-[10px] font-black uppercase tracking-[0.4em] mb-6 block">Hotel Reservations</span>
-            <h2 class="text-3xl md:text-5xl text-midnight font-heading font-black tracking-tighter leading-tight uppercase">Strategic Hotel Reservations for <br><span class="text-indigo">IFC 2026 Delegates</span></h2>
+            <h2 class="text-2xl md:text-5xl text-midnight font-heading font-black tracking-tighter leading-tight uppercase">Strategic Hotel Reservations for <br><span class="text-indigo">IFC 2026 Delegates</span></h2>
         </div>
 
-        <div class="relative group/hotels">
-            <!-- Navigation Arrows -->
-            <button onclick="scrollHotels('left')" class="absolute left-4 top-1/2 -translate-y-1/2 z-30 w-12 h-12 bg-white/90 backdrop-blur-md rounded-full shadow-2xl flex items-center justify-center text-midnight hover:bg-indigo hover:text-white transition-all opacity-0 group-hover/hotels:opacity-100 hidden md:flex">
-                <i class="fas fa-chevron-left"></i>
-            </button>
-            <button onclick="scrollHotels('right')" class="absolute right-4 top-1/2 -translate-y-1/2 z-30 w-12 h-12 bg-white/90 backdrop-blur-md rounded-full shadow-2xl flex items-center justify-center text-midnight hover:bg-indigo hover:text-white transition-all opacity-0 group-hover/hotels:opacity-100 hidden md:flex">
-                <i class="fas fa-chevron-right"></i>
-            </button>
-
-            <div id="scroll-row-hotels" class="overflow-x-auto scrollbar-hide md:overflow-visible pb-12 md:pb-0 scroll-smooth">
-                <div class="flex gap-10 md:animate-hotel-slider whitespace-nowrap items-start">
-                <?php
-                include "includes/data_hotels.php";
-                // Tripled buffer for 'Ghost Loop' mathematical infinity
-                $loopHotels = array_merge($hotels, $hotels, $hotels);
-                foreach($loopHotels as $h):
-                ?>
-                <div class="w-[280px] md:w-[320px] shrink-0 group cursor-pointer inline-block whitespace-normal">
-                    <div class="aspect-square rounded-[8px] overflow-hidden mb-8 relative shadow-evenza">
-                        <img src="<?php echo $h['local_image']; ?>" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" onerror="this.src='https://via.placeholder.com/600x600?text=Hotel+Image'">
-                    </div>
-                    <div class="space-y-4 px-2">
-                        <h4 class="text-midnight font-heading font-black text-lg uppercase tracking-tighter truncate"><?php echo $h['hotel_name']; ?></h4>
-                        <p class="text-midnight/40 text-[10px] font-black uppercase tracking-widest leading-relaxed flex items-center gap-2">
-                            <i class="fas fa-location-dot text-indigo"></i> <?php echo shortened($h['hotel_address'], 4); ?>
-                        </p>
-                        <div class="pt-6">
-                            <a href="<?php echo $h['hotel_website']; ?>" target="_blank" class="evenza-btn w-full !bg-indigo !px-8 !py-5 !text-[10px] !rounded-[4px] shadow-lg shadow-indigo/20 !text-white flex justify-between items-center hover:bg-midnight transition-all uppercase tracking-[0.2em] font-black">
-                                <span>Start Booking</span> <i class="fas fa-arrow-right-long text-[10px]"></i>
-                            </a>
-                        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-y-16 gap-x-8">
+            <?php
+            include "includes/data_hotels.php";
+            foreach($hotels as $h):
+            ?>
+            <div class="group cursor-pointer">
+                <div class="aspect-square rounded-[8px] overflow-hidden mb-6 relative shadow-evenza">
+                    <img src="<?php echo $h['local_image']; ?>" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" onerror="this.src='https://via.placeholder.com/600x600?text=Hotel+Image'">
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-midnight font-heading font-black text-base uppercase tracking-tighter truncate leading-tight"><?php echo $h['hotel_name']; ?></h4>
+                    <p class="text-midnight/40 text-[9px] font-black uppercase tracking-widest leading-relaxed flex items-center gap-2">
+                        <i class="fas fa-location-dot text-indigo"></i> <?php echo shortened($h['hotel_address'], 4); ?>
+                    </p>
+                    <div class="pt-4">
+                        <a href="<?php echo $h['hotel_website']; ?>" target="_blank" class="evenza-btn w-full !bg-midnight !px-6 !py-4 !text-[9px] !rounded-[4px] shadow-lg shadow-indigo/20 !text-white flex justify-between items-center hover:!bg-indigo hover:!text-midnight transition-all uppercase tracking-[0.2em] font-black">
+                            <span>Book Now</span> <i class="fas fa-arrow-right-long text-[10px]"></i>
+                        </a>
                     </div>
                 </div>
-                <?php endforeach; ?>
             </div>
+            <?php endforeach; ?>
         </div>
     </div>
 </section>
 
 <!-- [SECTION 02] Reflections: Pioneer Testimonials -->
 <section class="py-20 md:py-32 bg-midnight relative overflow-hidden" id="testimonials">
-    <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
         <div class="text-center mb-16 md:mb-32">
             <span class="text-indigo text-[10px] font-black uppercase tracking-[0.4em] mb-4 md:mb-6 block">Reflections</span>
             <h2 class="text-4xl md:text-6xl text-white font-heading font-black tracking-tighter">Voice of the <br><span class="text-indigo">Pioneer Gentry</span></h2>
@@ -686,7 +612,7 @@ include "includes/header.php";
 
 <!-- Section 8: FAQ Section -->
 <section class="py-20 md:py-40 bg-white overflow-hidden" id="faq">
-    <div class="max-w-4xl mx-auto px-6">
+    <div class="max-w-4xl mx-auto px-4 md:px-6">
         <div class="text-center mb-16 md:mb-24">
             <span class="text-indigo text-[10px] font-black uppercase tracking-[0.4em] mb-4 md:mb-6 block">Clarity & Support</span>
             <h2 class="text-4xl md:text-5xl font-heading font-black text-midnight uppercase tracking-tighter">Frequently Asked Questions</h2>
@@ -707,7 +633,7 @@ include "includes/header.php";
             ];
             foreach($faqs as $f):
             ?>
-            <div class="p-6 md:p-8 border border-indigo/10 rounded-premium group hover:border-indigo transition-all cursor-pointer bg-slate-50/50">
+            <div class="p-6 md:p-8 border border-indigo/10 rounded-premium group hover:border-indigo transition-all cursor-pointer bg-section/50">
                 <h4 class="text-base md:text-lg font-black text-midnight uppercase tracking-tight flex items-center justify-between">
                     <?php echo $f['q']; ?>
                     <i class="fas fa-plus text-[10px] text-indigo/20 group-hover:rotate-45 transition-all"></i>
@@ -737,27 +663,52 @@ include "includes/header.php";
     }
     setInterval(updateCountdown, 1000); updateCountdown();
 
-    // Background Slider Logic
+    // Background Slider Logic with Dual Angled Shutter Reveal
     let currentSlide = 0;
     const sliderContainer = document.getElementById('hero-slider');
+    const s1 = document.getElementById('shutter-1');
+    const s2 = document.getElementById('shutter-2');
     const slides = sliderContainer ? sliderContainer.querySelectorAll('[data-slide]') : [];
+
     function nextSlide() {
-        if (!slides.length) return;
-        slides[currentSlide].classList.remove('opacity-100');
-        slides[currentSlide].classList.add('opacity-0');
-        currentSlide = (currentSlide + 1) % slides.length;
-        slides[currentSlide].classList.remove('opacity-0');
-        slides[currentSlide].classList.add('opacity-100');
+        if (!slides.length || !s1 || !s2) return;
+
+        // 1. Close Shutters (Converge from corners)
+        s1.style.transform = 'translate3d(0, 0, 0)';
+        s2.style.transform = 'translate3d(0, 0, 0)';
+
+        // 2. Wait for convergence before swapping images
+        setTimeout(() => {
+            // Swap slides
+            slides[currentSlide].classList.remove('opacity-100');
+            slides[currentSlide].classList.add('opacity-0');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.remove('opacity-0');
+            slides[currentSlide].classList.add('opacity-100');
+
+            // 3. Open Shutters (Push back)
+            setTimeout(() => {
+                s1.style.transform = 'translate3d(-100%, -100%, 0)';
+                s2.style.transform = 'translate3d(100%, 100%, 0)';
+
+                // Shutters are now off-screen
+            }, 250); // Slight pause at fully covered state
+        }, (window.innerWidth <= 360 ? 650 : 
+           (window.innerWidth <= 390 ? 700 : 
+           (window.innerWidth <= 480 ? 750 : 
+           (window.innerWidth <= 768 ? 950 : 
+           (window.innerWidth <= 900 ? 1050 : 1650)))))); // Wait for convergence + 150ms buffer
     }
-    if (slides.length) setInterval(nextSlide, 5000);
+    if (slides.length) setInterval(nextSlide, 7500); 
 
     // Typing Effect Logic
     const typingText = document.getElementById('typing-text');
     const phrases = [
+        "Territorial Enlargement — Give Me More Land.",
+        "A generational encounter for apostolic pioneers and builders.",
         "Birthing place of giants and the takeover generation.",
-        "A generational encounter for alignment and direction.",
-        "Kingdom giants will emerge and vision will receive structure.",
-        "Building global ministry and breaking every growth barrier."
+        "Expand your territory. Receive your portion. July 13–16, 2026.",
+        "Kingdom territory is expanding. Come and receive your mandate."
     ];
     let phraseIdx = 0;
     let charIdx = 0;

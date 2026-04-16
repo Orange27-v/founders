@@ -74,7 +74,7 @@ require_once "dbconfig.php";
 
             <div class="mt-8">
                 <a href="registration" class="evenza-btn !w-full !justify-center !py-6 !rounded-[12px] bg-grad-evenza shadow-violet ring-8 ring-indigo/5">
-                    Registration Now
+                    Register Now
                 </a>
             </div>
         </div>
@@ -87,15 +87,14 @@ require_once "dbconfig.php";
     <!-- Sticky Navigation: Evenza Style -->
     <nav class="fixed top-0 left-0 w-full z-[100] bg-midnight/95 backdrop-blur-3xl border-b border-white/5 py-4 transition-all duration-700" id="mainNav">
         <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
-            <a href="home" class="flex items-center gap-3 lg:gap-2 group">
+            <a href="home" class="flex items-center gap-4 group">
                 <div class="relative">
-                    <img src="assets/images/logo/logo-light.png" alt="IFC Logo" class="h-8 lg:h-14 w-auto brightness-0 invert opacity-100">
-                    <div class="absolute -inset-6 bg-indigo/20 rounded-premium blur-3xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <img src="assets/images/logo/logo-light.png" alt="IFC Logo" class="h-10 lg:h-12 w-auto relative z-10">
+                    <div class="absolute inset-0 bg-indigo/20 rounded-full blur-2xl opacity-60 group-hover:opacity-100 transition-opacity"></div>
                 </div>
-                <div class="flex items-center leading-none gap-2 lg:gap-4">
-                    <span class="font-heading font-medium text-sm lg:text-xs tracking-tight lg:tracking-tighter text-white uppercase mt-1">
-                        International<span class="text-indigo/60"><br></span> founders' conference
-                    </span>
+                <div class="flex flex-col justify-center leading-none">
+                    <span class="text-white/40 text-[8px] lg:text-[9px] font-black uppercase tracking-[0.2em] mb-0">International Founders</span>
+                    <span class="text-white text-base lg:text-xl font-heading font-black tracking-tighter uppercase">Conference  <span class="text-indigo">2026</span></span>
                 </div>
             </a>
             
@@ -113,7 +112,7 @@ require_once "dbconfig.php";
 
             <div class="flex items-center gap-4 lg:gap-8">
                 <a href="registration" class="hidden sm:inline-block evenza-btn !py-4 !px-12 bg-grad-evenza text-xs font-black rounded-[4px] ring-8 ring-indigo/10 hover:ring-indigo/20 transition-all">
-                    Registration Now
+                    Register Now
                 </a>
                 
                 <!-- Mobile Toggle -->

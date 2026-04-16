@@ -11,11 +11,19 @@
     theme: {
       extend: {
         colors: {
-          midnight: '#0f172a',
-          indigo: '#6366f1',
-          violet: '#a855f7',
-          'slate-50': '#f8fafc',
-          'brand-dark': '#0f172a',
+          // IFC 2026 Brand Theme (April 2026)
+          // Keep legacy token names (midnight/indigo/violet) as aliases so existing markup stays intact.
+          midnight: '#001B2E',   // Deep Navy (dark backgrounds / primary dark)
+          indigo: '#00D09C',     // Vibrant Teal (primary accent)
+          violet: '#00A37A',     // Deeper teal (secondary accent for depth/gradients)
+
+          section: '#F7F7F7',    // Section Light (light surfaces)
+          soft: '#E5E5E5',       // Soft Gray (borders/dividers)
+          ink: '#2D2D2D',        // Deep Gray (primary text on light)
+
+          // Back-compat aliases
+          mist: '#F7F7F7',
+          'brand-dark': '#2D2D2D',
         },
         fontFamily: {
           heading: ['Outfit', 'sans-serif'],
@@ -23,15 +31,17 @@
           mono: ['Courier New', 'monospace'],
         },
         backgroundImage: {
-          'grad-evenza': 'linear-gradient(135deg, #6366f1 0%, #a855f7 100%)',
-          'grad-midnight': 'linear-gradient(180deg, #0f172a 0%, #1e1b4b 100%)',
+          // Keep CTAs readable: mostly Navy with a Teal glow edge.
+          'grad-evenza': 'linear-gradient(135deg, #00645a 15%, #00d09c 85%)',
+          // Subtle depth gradient on dark surfaces (Navy -> Teal haze)
+          'grad-midnight': 'linear-gradient(180deg, #001B2E 0%, rgba(0, 208, 156, 0.18) 100%)',
         },
         borderRadius: {
           'premium': '0.75rem', /* Balanced 12px rounded-xl feel */
         },
         boxShadow: {
-          'evenza': '0 25px 50px -12px rgba(99, 102, 241, 0.25)',
-          'violet': '0 20px 40px -10px rgba(168, 85, 247, 0.3)',
+          'evenza': '0 25px 50px -12px rgba(0, 27, 46, 0.18)',
+          'violet': '0 20px 40px -10px rgba(0, 208, 156, 0.22)',
         },
         animation: {
           /* Desktop Animation Speeds (Lower = Faster, Higher = Slower) */
@@ -65,21 +75,21 @@
     
     body { 
         background-color: #ffffff; 
-        color: #0f172a; 
+        color: #2D2D2D; 
         font-family: 'Outfit', sans-serif;
         overflow-x: hidden;
     }
 
     h1, h2, h3, h4, h5, h6 {
-        color: #0f172a;
+        color: #001B2E;
         font-family: 'Outfit', sans-serif;
         font-weight: 950;
         letter-spacing: -0.04em;
     }
 
     .section-grid {
-        background-image: linear-gradient(rgba(99, 102, 241, 0.03) 1px, transparent 1px),
-                        linear-gradient(90deg, rgba(99, 102, 241, 0.03) 1px, transparent 1px);
+        background-image: linear-gradient(rgba(0, 208, 156, 0.03) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(0, 208, 156, 0.03) 1px, transparent 1px);
         background-size: 80px 80px;
     }
 
@@ -92,14 +102,14 @@
     }
 
     .glass-card-dark {
-        background: rgba(15, 23, 42, 0.6);
+        background: rgba(0, 27, 46, 0.6);
         backdrop-filter: blur(24px);
         -webkit-backdrop-filter: blur(24px);
         border: 1px solid rgba(255, 255, 255, 0.05);
     }
 
     .evenza-btn {
-        background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+        background: linear-gradient(135deg, #00645a 15%, #00d09c 85%);
         color: white;
         padding: 1.25rem 3rem;
         border-radius: 4px;

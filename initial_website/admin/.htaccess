@@ -1,0 +1,11 @@
+Options -MultiViews
+RewriteEngine On
+
+# Ensure we don't rewrite actual files or directories
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# General clean URLs for PHP files in the admin directory
+# Example: /admin/dashboard -> /admin/dashboard.php
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
